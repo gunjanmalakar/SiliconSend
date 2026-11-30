@@ -1,0 +1,37 @@
+# Builds an installable Silicon Send APK on GitHub's servers (which have the Android SDK).
+# Push this repo to GitHub, or run it from the Actions tab (Run workflow), then download the
+# "silicon-send-apk" artifact — that .apk installs on any Android 7.0+ phone.
+name: Build APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Build debug APK
+        run: ./gradlew assembleDebug --stacktrace
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: silicon-send-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error

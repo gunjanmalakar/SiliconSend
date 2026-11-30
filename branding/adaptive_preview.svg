@@ -1,0 +1,15 @@
+<svg width="432" height="432" viewBox="0 0 108 108" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F46E5"/><stop offset="0.52" stop-color="#2563EB"/><stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <clipPath id="squircle"><path d="M54,2 C20,2 2,20 2,54 C2,88 20,106 54,106 C88,106 106,88 106,54 C106,20 88,2 54,2 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bg)"/>
+    <path stroke="#4DFFFFFF" stroke-width="4.5" stroke-linecap="round" d="M12,50 L26,47"/>
+    <path stroke="#73FFFFFF" stroke-width="4.5" stroke-linecap="round" d="M14,60 L28,57"/>
+    <path fill="#FFFFFF" d="M29.87,74.7 L78.15,54.0 L29.87,33.3 L29.85,49.4 L64.35,54.0 L29.85,58.6 Z"/>
+    <path fill="#9FC0FF" fill-opacity="0.55" d="M29.85,49.4 L64.35,54.0 L29.85,58.6 Z"/>
+  </g>
+</svg>

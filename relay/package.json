@@ -1,0 +1,9 @@
+{
+  "name": "silicon-send-relay",
+  "version": "1.0.0",
+  "description": "Blind relay for Silicon Send — pairs two phones by a 6-digit code and forwards ciphertext. No account, no file storage.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" },
+  "engines": { "node": ">=18" }
+}

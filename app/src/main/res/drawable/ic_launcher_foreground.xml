@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- motion trail -->
+    <path android:strokeColor="#4DFFFFFF" android:strokeWidth="4.5" android:strokeLineCap="round"
+        android:pathData="M12,50 L26,47" />
+    <path android:strokeColor="#73FFFFFF" android:strokeWidth="4.5" android:strokeLineCap="round"
+        android:pathData="M14,60 L28,57" />
+    <!-- paper plane (Material send glyph, scaled & centered) -->
+    <path android:fillColor="#FFFFFFFF"
+        android:pathData="M29.87,74.7 L78.15,54.0 L29.87,33.3 L29.85,49.4 L64.35,54.0 L29.85,58.6 Z" />
+    <!-- crease -->
+    <path android:fillColor="#8C9FC0FF"
+        android:pathData="M29.85,49.4 L64.35,54.0 L29.85,58.6 Z" />
+</vector>
