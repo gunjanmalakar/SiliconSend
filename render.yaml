@@ -1,0 +1,11 @@
+# One-click deploy of the Silicon Send relay on Render (free tier, automatic HTTPS/WSS).
+# In Render: New + → Blueprint → connect this repo → Apply. You get a URL like
+# https://silicon-send-relay.onrender.com  →  use  wss://silicon-send-relay.onrender.com  in the app.
+services:
+  - type: web
+    name: silicon-send-relay
+    runtime: docker
+    dockerfilePath: ./relay/Dockerfile
+    dockerContext: ./relay
+    plan: free
+    healthCheckPath: /health

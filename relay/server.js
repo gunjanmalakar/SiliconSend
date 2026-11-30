@@ -66,5 +66,5 @@ setInterval(() => {
   for (const [code, r] of rooms) if (now - r.created > ROOM_TTL) { rooms.delete(code); }
 }, 60000).unref?.();
 
-server.listen(PORT, () => console.log(`Silicon Send relay on :${PORT}`));
+server.listen(PORT, "0.0.0.0", () => console.log(`Silicon Send relay on :${PORT}`));
 module.exports = { server };
