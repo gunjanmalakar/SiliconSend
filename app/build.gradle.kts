@@ -17,7 +17,7 @@ android {
         // The relay server you host (see /relay). Phones use this to reach each other
         // over the internet. Change it to your own domain, e.g. "wss://relay.yoursite.com".
         // The app also lets the user override it in Settings at runtime.
-        buildConfigField("String", "DEFAULT_RELAY_URL", "\"wss://relay.example.com\"")
+        buildConfigField("String", "DEFAULT_RELAY_URL", "\"wss://silicon-send-relay.onrender.com\"")
 
         // Paste your RELEASE signing certificate's SHA-256 here (see SECURITY.md) to turn on
         // the anti-tamper signature check. Leave blank during development to disable it.
